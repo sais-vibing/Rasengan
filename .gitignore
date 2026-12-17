@@ -9,3 +9,12 @@ dist/
 
 # OS
 .DS_Store
+
+# MediaPipe WASM copied from node_modules at dev/build time
+public/mediapipe/wasm/
+
+# Raw downloaded 3D source models (cleaned export lives in public/models/)
+3d/
+
+# Local-only Claude Code preview launcher
+.claude/launch.json
